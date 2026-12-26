@@ -238,4 +238,5 @@ def main(events):
     print("計", len(works), "作")
 
 
-main(os.path.abspath(sys.argv[1]))
+if __name__ == "__main__":
+    main(os.path.abspath(sys.argv[1]))
